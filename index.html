@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>She Can Foundation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="She Can Foundation - Empowering girls and changing the world through education and opportunities.">
+</head>
+<body>
+    <div class="theme-toggle">
+        <input type="checkbox" id="theme-switch" class="theme-switch" aria-label="Toggle Dark Mode">
+        <label for="theme-switch" class="theme-switch-label">
+            <span class="sun">☀️</span>
+            <span class="moon">🌙</span>
+        </label>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">She Can Foundation</div>
+    </nav>
+
+    <main class="container">
+        <section class="hero glass fade-in" id="about">
+            <div class="hero-content">
+                <h1 class="heading">Empowering Girls,<br> <span class="highlight">Changing the World</span></h1>
+                <p class="about-section slide-up">
+                    At <strong>She Can Foundation</strong>, we believe every girl deserves access to quality education, mentorship, and opportunities. We provide a safe space for young women to learn, grow, and build their dream futures without pressure.
+                </p>
+                <div class="button-wrapper slide-up" style="animation-delay: 0.2s;">
+                    <a href="#join" class="btn-primary" id="btn-join">Join Our Cause</a>
+                </div>
+            </div>
+            
+            <div class="image-wrapper pop-in">
+                <img src="assets/She Can Foundation.jpg" alt="Empowered girls smiling together" class="hero-image" id="hero-img">
+                <div class="image-backdrop"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 She Can Foundation. Built with ❤️ for our community.</p>
+    </footer>
+
+    <script>
+        const themeSwitch = document.getElementById('theme-switch');
+        const root = document.documentElement;
+        
+        // Check for saved user preference, if any, on load of the website
+        if (localStorage.getItem('theme') === 'dark') {
+            root.setAttribute('data-theme', 'dark');
+            themeSwitch.checked = true;
+        }
+        
+        themeSwitch.addEventListener('change', function() {
+            if (this.checked) {
+                root.setAttribute('data-theme', 'dark');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                root.removeAttribute('data-theme');
+                localStorage.setItem('theme', 'light');
+            }
+        });
+    </script>
+</body>
+</html>
